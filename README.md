@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hola, soy Michael Lopez Arenas 👋
 
-<!--
-**MikeTag/MikeTag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingeniería de Sistemas en la Universidad Jorge Tadeo Lozano (Bogotá), enfocado en ciberseguridad: **IAM y SOC**. Busco una práctica en ciberseguridad o soporte IT.
 
-Here are some ideas to get you started:
+## Proyectos destacados
+| Proyecto | Qué demuestra |
+|---|---|
+| [active-directory-iam-lab](https://github.com/MikeTag/active-directory-iam-lab) | Dominio con Windows Server, permisos por rol (RBAC) y políticas de grupo, con 9 pruebas de acceso documentadas |
+| [soc-apk-analysis](https://github.com/MikeTag/soc-apk-analysis) | Análisis de una APK sospechosa: IOCs, mapeo a MITRE ATT&CK y regla de detección |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Herramientas
+Windows Server · Active Directory · PowerShell · Linux (Kali) · MobSF · VirtualBox · Git/GitHub · MITRE ATT&CK · YARA
+
+## Formación complementaria
+Certificaciones de IBM SkillsBuild, Cisco y Google SecOps Foundation, y simulaciones laborales de Forage (Mastercard, Deloitte y AIG).
+
+## Contacto
+[LinkedIn](https://www.linkedin.com/in/michael-felipe-lopez/)
